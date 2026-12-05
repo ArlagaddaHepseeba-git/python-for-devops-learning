@@ -1,3 +1,5 @@
+PHASE 1 — PYTHON FUNDAMENTALS
+
 01. Python Introduction
 - What is Python?
 - Features of Python
@@ -68,6 +70,7 @@
 - List and dictionary comprehensions
 
 PHASE 2 — CORE PYTHON PROGRAMMING
+
 08. Functions
 - Defining functions
 - Calling functions
@@ -124,6 +127,7 @@ PHASE 2 — CORE PYTHON PROGRAMMING
 - Abstraction
 
 PHASE 3 — INTERMEDIATE PYTHON
+
 13. Advanced Python Concepts
 - Iterators
 - Generators
@@ -151,6 +155,8 @@ PHASE 3 — INTERMEDIATE PYTHON
 - JSON responses
 - requests library
 - API error handling
+
+PHASE 4 — PYTHON FOR DEVOPS AND AWS
 
 16. Python Automation
 - Automating repetitive tasks
@@ -191,6 +197,7 @@ PHASE 3 — INTERMEDIATE PYTHON
 - Automating AWS tasks
 
 PHASE 5 — PRACTICAL PROJECTS
+
 20. Python Mini Projects
 - Project 1: Server health monitoring script
 - Project 2: Disk space monitoring script
